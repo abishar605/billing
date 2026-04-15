@@ -1,11 +1,13 @@
-package com.example.billing;
+package com.example.payroll;
 
 public class Main {
     public static void main(String[] args) {
-        BillingService service = new BillingService();
-        int units = 250;
 
-        double bill = service.calculateBill(units);
-        System.out.println("Electricity Bill: ₹" + bill);
+        PayrollService service = new PayrollService();
+        double basicSalary = 20000;
+
+        double salary = service.calculateSalary(basicSalary);
+
+        System.out.println("Net Salary: ₹" + salary);
     }
 }

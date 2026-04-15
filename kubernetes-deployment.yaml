@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: payroll-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: payroll
+  template:
+    metadata:
+      labels:
+        app: payroll
+    spec:
+      containers:
+      - name: payroll-container
+        image: your-dockerhub-username/payroll-app
+        ports:
+        - containerPort: 8080
